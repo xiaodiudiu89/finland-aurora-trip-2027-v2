@@ -222,6 +222,15 @@ button{font:inherit;color:inherit}
 .b-core{background:var(--ink);color:var(--bg)}.b-core::before{background:var(--aurora-deep)}
 .b-shortlist{background:var(--violet-soft);color:var(--violet)}
 .b-none{background:transparent;color:var(--ink-3);border-color:var(--line-2)}
+.b-rec{background:transparent;color:var(--ink-2);border-color:var(--line-2);border-style:dotted}
+.b-est{background:transparent;color:var(--ink-3);border-color:var(--ink-3);border-style:dashed}
+.b-recovery{background:var(--rose-soft);color:var(--rose)}
+.b-plan{background:rgba(255,255,255,.06);color:var(--amber);border-color:var(--amber-soft)}
+.keytimes{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:10px}
+.keytimes .kt{border:1px solid var(--line);border-radius:var(--r-s);padding:12px 14px;background:var(--panel)}
+.keytimes .kt h4{margin:0 0 8px;font-size:13px;color:var(--ink)}
+.keytimes .kt div{display:flex;gap:10px;font-size:13px;color:var(--ink-2);padding:3px 0}
+.keytimes .kt div b{font-family:Fraunces,serif;color:var(--aurora);min-width:86px;font-size:15px}
 
 /* tables */
 .tbl-wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);backdrop-filter:blur(10px);margin:12px 0 28px}
@@ -388,7 +397,7 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
         <li><span class="d">1/2<small>周六</small></span><span>22:05 新加坡 → 赫尔辛基，Finnair AY132 夜航</span><span class="b b-booked">BOOKED</span></li>
         <li><span class="d">1/3<small>周日</small></span><span>抵达罗瓦涅米 · 19:00–02:00 Wild About Lapland 极光追猎</span><span class="b b-booked">BOOKED</span></li>
         <li><span class="d">1/4<small>周一</small></span><span>Sampo 破冰船下午巡航（含 Rovaniemi 往返接送）</span><span class="b b-paid">PAID</span></li>
-        <li><span class="d">1/5<small>周二</small></span><span>恢复日 · 20:30 Apukka Snowtrain 极光营地</span><span class="b b-booked">BOOKED</span></li>
+        <li><span class="d">1/5<small>周二</small></span><span>圣诞老人村 · 14:00 冰上卡丁车（待订）· 17:00 晚餐二选一 · 19:40 发车 / 20:30 Apukka Snowtrain</span><span class="b b-booked">BOOKED</span></li>
         <li><span class="d">1/6<small>周三</small></span><span>08:00 Korouoma 冰瀑徒步 · 18:30 Ravintola Nili</span><span class="b b-booked">BOOKED</span></li>
         <li><span class="d">1/7<small>周四</small></span><span>大巴转场萨里山 · 入住 NLV 玻璃屋 · 机动夜</span><span class="b b-flexible">FLEXIBLE</span></li>
         <li><span class="d">1/8<small>周五</small></span><span>雪地摩托 &amp; 冰钓 · 极光保险夜</span><span class="b b-tobook">TO BOOK</span></li>
@@ -401,12 +410,24 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
       <h3>关键时间节点</h3>
       <ul class="dead">
         <li><span class="when">✅ 已完成</span><span><b>NLV 尾款已扣款</b> €1,030.40 · 全额 €1,288 已付清</span></li>
-        <li><span class="when">等回复</span><span><b>Taiga 邮件回复</b> · 12/1 已询问 1/5 17:00 能否提前订位（官网 12/1–2/28 只接受 walk-in）· 1/5 已订 Gustav 17:00 兜底</span></li>
+        <li><span class="when">12/29 前</span><span><b>决定 1/6 是否改 Riisitunturi</b> · 目前保留 Korouoma 冰瀑，不自动更换（7 天内取消扣 50%）</span></li>
+        <li><span class="when">1/4 19:40 前</span><span><b>Apukka 免费取消（保守截止）</b> · 官方为提前 24 小时以上</span></li>
+        <li><span class="when">临近 1/5</span><span><b>晚餐二选一</b> · Arctic Restaurant / Gustav 均已订 17:00，选定后在期限前取消另一家</span></li>
         <li><span class="when">12/20 前</span><span><b>Airbnb 全额退款截止</b> · Rovaniemi Valtakatu 40</span></li>
         <li><span class="when">12/20 前</span><span><b>Sampo 免费取消</b> · 官方为开始前 14 天（GMT+2），建议提前处理</span></li>
-        <li><span class="when">待办</span><span><b>1/8 S3 雪地摩托冰钓</b> TO BOOK · <b>1/7 Holiday Club → NLV</b> TO CONFIRM · <b>1/9 NLV → Ivalo</b> TO ARRANGE</span></li>
+        <li><span class="when">待办</span><span><b>1/5 14:00 Ice Karting</b> TO BOOK · <b>1/8 S3 雪地摩托冰钓</b> TO BOOK · <b>Husky 免责协议</b> 两人签署 · <b>1/7 Holiday Club → NLV</b> TO CONFIRM · <b>1/9 NLV → Ivalo</b> TO ARRANGE</span></li>
       </ul>
       <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="jump" data-go="bookings">查看预订与待办</button><button class="jump" data-go="aurora">查看极光策略</button></div>
+    </div>
+  </div>
+
+  <div class="card card-pad" style="margin-top:16px">
+    <h3>⏰ 关键集合 / 发车时间（芬兰当地时间 EET）</h3>
+    <div class="keytimes">
+      <div class="kt"><h4>1/4 Sampo 破冰船 · Scandic Pohjanhovi</h4><div><b>09:45–09:50</b>酒店正门外候车</div><div><b>10:00</b>Shuttle 发车</div><div><b>13:30</b>巡航开始</div></div>
+      <div class="kt"><h4>1/5 Apukka Snowtrain · Korkalonkatu 23</h4><div><b>19:30</b>抵达集合点</div><div><b>19:40</b>Shuttle 发车</div><div><b>20:30</b>活动开始</div><div><b>23:30</b>活动结束</div></div>
+      <div class="kt"><h4>1/6 Korouoma 冰瀑 · Beyond Arctic Office</h4><div><b>07:45</b>Office 集合（Valtakatu 21）</div><div><b>08:00</b>出发</div></div>
+      <div class="kt"><h4>1/9 Husky 10km · NLV Safari House</h4><div><b>09:15</b>签到</div><div><b>09:30</b>开始</div><div><b>11:15</b>结束</div></div>
     </div>
   </div>
 </section>
@@ -418,7 +439,7 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
     <span class="dchip grp">罗瓦涅米</span>
     <button class="dchip" data-day="1" aria-selected="true"><b>1<small>1/3 周日</small></b><span>抵达 + 极光追猎</span></button>
     <button class="dchip" data-day="2"><b>2<small>1/4 周一</small></b><span>Sampo 破冰船</span></button>
-    <button class="dchip" data-day="3"><b>3<small>1/5 周二</small></b><span>轻松日 + Snowtrain</span></button>
+    <button class="dchip" data-day="3"><b>3<small>1/5 周二</small></b><span>圣诞村 + Snowtrain</span></button>
     <button class="dchip" data-day="4"><b>4<small>1/6 周三</small></b><span>Korouoma 冰瀑</span></button>
     <span class="dchip grp">萨里山</span>
     <button class="dchip" data-day="5"><b>5<small>1/7 周四</small></b><span>转场 → 玻璃屋</span></button>
@@ -450,14 +471,16 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
             <li><span class="t">05:45</span><div><div class="what">抵达赫尔辛基 HEL</div></div></li>
             <li><span class="t">11:55</span><div><div class="what">HEL → RVN 内陆航班 <span class="b b-booked">BOOKED</span><span class="cost">CNY 2,230 / 2人</span></div></div></li>
             <li><span class="t soft">下午</span><div><div class="what">抵达罗瓦涅米 · 入住 Airbnb · 休息 + 吃饭</div><div class="note">Airbnb 地址：Valtakatu 40, 96200 Rovaniemi</div></div></li>
-            <li><span class="t">17:00</span><div><div class="what">晚餐（可选）：Arctic Restaurant <span class="b b-optional">OPTIONAL</span><span class="b b-none">未预约</span></div><div class="note">现代北欧料理 · 北极鱼类 · 驯鹿 · 市中心 · 如预约 17:00 需确保 18:30 前结束用餐（18:40 要出发去 WAL office）· 决定前先核对追光集合时间</div></div></li>
+            <li><span class="t soft">下午</span><div><div class="what">午餐 · 补觉 · 休息 <span class="b b-recovery">RECOVERY</span></div><div class="note">长途飞行后优先入住、吃饭和休息，不安排圣诞老人村或其他景点 · 14:00 左右按睡眠和体力决定是否需要申请免费改期（当天 15:00 前可申请）</div></div></li>
+            <li><span class="t">17:00</span><div><div class="what">晚餐（17:00 左右，灵活用餐）<span class="b b-optional">OPTIONAL</span></div><div class="note">不预约，就近灵活吃 · 18:40 要出发去 WAL Office</div></div></li>
           </ul></div>
         <div class="block"><div class="block-title">夜晚 — 集合与返程方式已确认</div>
           <ul class="tl">
-            <li><span class="t">18:40</span><div><div class="what">从 Airbnb 出发，前往 Wild About Lapland Office</div><div class="note">Meeting Point：Wild About Lapland Office · 自行前往 · 19:00 前抵达 <span class="b b-confirmed">CONFIRMED</span></div></div></li>
+            <li><span class="t">18:40</span><div><div class="what">从 Airbnb 出发，前往 Wild About Lapland Office <span class="b b-rec">RECOMMENDED</span></div><div class="note">Meeting Point：Wild About Lapland Office · 自行前往 · <strong>19:00 前抵达</strong> <span class="b b-confirmed">CONFIRMED</span></div></div></li>
             <li class="core"><span class="t">19:00</span><div><div class="what">Guaranteed Northern Lights Hunting Adventure <span class="b b-core">核心</span><span class="b b-booked">BOOKED</span></div><div class="note">Wild About Lapland · 19:00–02:00（约 7h）· 2 adults · €340 / 2人 · 含专业导游摄影</div></div></li>
-            <li><span class="t">02:00</span><div><div class="what">返程 · 可直接送回住宿 <span class="b b-confirmed">CONFIRMED</span></div><div class="warn">⚠️ 返程提醒：活动当天告诉导游/司机，需要送回 Airbnb（Valtakatu 40）。</div></div></li>
+            <li><span class="t">02:00</span><div><div class="what">次日 02:00 左右结束 · 可直接送回 Airbnb <span class="b b-confirmed">返程 CONFIRMED</span><span class="b b-est">时间 ESTIMATED</span></div><div class="warn">⚠️ 返程提醒：活动当天告诉导游/司机，需要送回 Airbnb（Valtakatu 40）。</div></div></li>
           </ul></div>
+        <div class="callout"><p><strong>时间变动 / 保证政策：</strong>默认 19:00 开始，可能因天气提前到 18:00（当天通知）· 当天 15:00 前可申请免费改期（视新日期名额）· 因天气由运营方取消，或参加但未观测到极光（以相机拍到为准），按保证政策全额退款 · 摄影照片预计次日发送，下载链接有效 30 天</p><p><strong>主动取消：</strong>超过 7 天（365 天内）扣 10% · 7 天以内、超过 1 天扣 50% · 1 天以内扣 100%</p></div>
       </div>
       <div class="costs"><span>HEL→RVN 机票<b>CNY 2,230 / 2人</b></span><span>极光追猎<b>€340 / 2人</b></span></div>
     </article>
@@ -475,37 +498,64 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
           </ul></div>
         <div class="block"><div class="block-title">当天时间线</div>
           <ul class="tl">
+            <li><span class="t">08:30</span><div><div class="what">起床 · 早餐 <span class="b b-rec">RECOMMENDED</span></div></div></li>
+            <li><span class="t">09:30</span><div><div class="what">从 Airbnb 出发前往 Scandic Pohjanhovi <span class="b b-rec">RECOMMENDED</span></div></div></li>
             <li><span class="t">09:45</span><div><div class="what">09:45–09:50 抵达 Scandic Pohjanhovi 正门外 <span class="b b-confirmed">PICKUP CONFIRMED</span></div><div class="note"><p>Scandic Pohjanhovi Hotel · Pohjanpuistikko 2, Rovaniemi — 供应商已正式通知 shuttle supplier</p><p>认车提示：在酒店正门外等候 · 巴士会尽量停靠在正门附近 · 大概率为大型黑色巴士 · 认准车身 Icebreaker 图案与标识 · 务必准时</p></div></div></li>
             <li><span class="t">10:00</span><div><div class="what">Icebreaker shuttle 发车 <span class="b b-confirmed">CONFIRMED</span></div></div></li>
             <li><span class="t">11:30</span><div><div class="what">抵达 Kemi SnowCastle 区</div><div class="note">11:30–12:45 · Cruise check-in + SnowCastle 展览</div></div></li>
             <li><span class="t">13:00</span><div><div class="what">SnowCastle 区出发 → 港口 · 13:15 抵达 Sampo 码头</div></div></li>
-            <li class="core"><span class="t">13:30</span><div><div class="what">Icebreaker Sampo Cruise · 13:30–17:30（4h）</div><div class="note">Lunch · Ship tour · Ice floating · Frozen sea activities</div></div></li>
+            <li class="core"><span class="t">13:30</span><div><div class="what">Icebreaker Sampo Cruise · 13:30–17:30（4h）<span class="b b-booked">BOOKED</span></div><div class="note">Lunch · Ship tour · Ice floating · Frozen sea activities</div></div></li>
             <li><span class="t">17:40</span><div><div class="what">离港 · 17:50 SnowCastle 区短停 5 分钟</div></div></li>
-            <li><span class="t">19:40</span><div><div class="what">约 19:40 回到 Scandic Pohjanhovi Hotel <span class="b b-confirmed">DROP-OFF CONFIRMED</span></div><div class="note"><p>Drop-off 地点已确认：Scandic Pohjanhovi Hotel · 返程时间为估算，视路况而定 · 当晚不安排其他活动，休息</p><p>🍴 餐饮：船上已含午餐，当晚不预约正式晚餐，回来后灵活简餐</p></div></div></li>
+            <li><span class="t">19:40</span><div><div class="what">约 19:40 回到 Scandic Pohjanhovi Hotel <span class="b b-confirmed">DROP-OFF CONFIRMED</span><span class="b b-est">时间 ESTIMATED</span></div><div class="note"><p>Drop-off 地点已确认：Scandic Pohjanhovi Hotel · 返程时间为估算，视路况而定 · 当晚不安排其他活动，休息</p><p>🍴 餐饮：船上已含午餐，当晚不预约正式晚餐，回来后灵活简餐</p></div></div></li>
+            <li><span class="t">20:00</span><div><div class="what">约 20:00 回到 Airbnb · 简餐 / 热饮 / 洗澡 / 休息 <span class="b b-est">ESTIMATED</span><span class="b b-recovery">RECOVERY</span></div><div class="note">当晚不新增正式活动或餐厅预约</div></div></li>
           </ul></div>
-        <div class="callout">🚌 取消政策（官方）：Free cancellation when made no later than 14 days before the start of the reservation (GMT+2)，截止前取消全额退款，可通过官方 My Page 或联系运营方办理 · 建议最晚 2026/12/20 前处理取消，避免卡 14 天截止时间</div>
+        <div class="callout">🚌 取消政策（官方）：Free cancellation when made no later than 14 days before the start of the reservation (GMT+2)，截止前取消全额退款，可通过官方 My Page 或联系运营方办理 · 建议最晚 2026/12/20 前处理取消，避免卡 14 天截止时间 · 超过期限不退款也不能改期 · 芬兰办公室工作时间 08:00–16:00</div>
       </div>
       <div class="costs"><span>Cruise + 接送<b>€1,052 / 2人</b></span><span>摄影服务<b>€60 / 2人</b></span><span>合计<b>€1,112 / 2人 · 已付清</b></span></div>
     </article>
 
     <article class="day" id="d3">
       <div class="day-head"><div class="day-num">3</div>
-        <div class="day-meta"><div class="dateline"><span>1月5日 周二</span><span>📍 罗瓦涅米</span></div><h3>轻松日 + Apukka Snowtrain</h3></div></div>
+        <div class="day-meta"><div class="dateline"><span>1月5日 周二</span><span>📍 罗瓦涅米</span></div><h3>圣诞老人村 + 冰上卡丁车 + Apukka Snowtrain</h3></div></div>
       <div class="day-body">
-        <div class="block"><div class="block-title">白天 — Recovery / Easy Day</div>
+        <div class="callout">Easy Day / Recovery Day · 自然醒、轻松游玩，不安排全天高强度徒步 · 下午留出休息时间，把体力留给晚间 Snowtrain</div>
+        <div class="block"><div class="block-title">上午 — 早午餐</div>
           <ul class="tl">
-            <li><span class="t">10:00</span><div><div class="what">自然醒 · 恢复日</div></div></li>
-            <li><span class="t soft">白天</span><div><div class="what">圣诞老人村等轻松活动</div><div class="note">北极圈地标 · 免费进入 · 不安排高强度项目</div></div></li>
-            <li><span class="t">17:00</span><div><div class="what">晚餐：Gustav Kitchen &amp; Bar <span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div><div class="note"><p>2027年1月5日（周二）17:00 · 2人 · Restaurant Hall · Koskikatu 12, Rovaniemi · TableOnline 订位</p><p>桌子保留 2 小时（17:00–19:00），18:30 前结束用餐没问题（19:30 需到 Korkalonkatu 23 集合 Apukka）· 已向餐厅留言 18:30 前结束 · 无押金 · 取消条款确认页未列明，以确认信为准 · <a href="https://www.gustavkitchenbar.fi/en/home/">gustavkitchenbar.fi</a></p><p>Taiga（Valtakatu 33）<span class="b b-waiting">WAITING FOR REPLY</span>：官网公告：2026年12月1日—2027年2月28日不接受订位，只接受 walk-in（1/5 在此窗口内）· 12月1日已发邮件询问 1/5 17:00 两人能否提前订位，等待回复</p><p>若不能订：1/5 当天 16:00 开门就去 walk-in；若能订：再决定是否换回 Taiga 并取消 Gustav</p></div></div></li>
+            <li><span class="t soft">上午</span><div><div class="what">睡到自然醒 <span class="b b-flexible">FLEXIBLE</span></div></div></li>
+            <li><span class="t">10:30</span><div><div class="what">早午餐：Osaka Teppanyaki Rovaniemi（10:30–11:45）<span class="b b-plan">PLANNED</span><span class="b b-none">WALK-IN</span></div><div class="note"><p>日式及亚洲自助 · 海鲜 · 铁板烧 · Koskikatu 25, 96200 Rovaniemi（Rinteenkulma 购物中心一楼）· Airbnb 步行约 5–10 分钟 · 两人约 €30–40（暂估）</p><p><span class="b b-toconfirm">TO CONFIRM</span> 1/5 营业时间 · 10:30 是否已有自助 · 实际自助价格 · <a href="https://www.google.com/maps/search/?api=1&amp;query=Osaka+Teppanyaki+Rovaniemi">Google Maps</a></p></div></div></li>
+            <li><span class="t">11:45</span><div><div class="what">打车前往圣诞老人村（11:45–12:05）<span class="b b-est">ESTIMATED</span></div><div class="note">约 8 km · 车程约 10–15 分钟，预留 20 分钟 · Taxi 单程约 €25–35 / 辆（参考）· 公交约 25–35 分钟另加候车 · <a href="https://www.google.com/maps/dir/Osaka+Teppanyaki+Rovaniemi/Santa+Claus+Village+Rovaniemi/">路线</a></div></div></li>
           </ul></div>
-        <div class="block"><div class="block-title">夜晚</div>
+        <div class="block"><div class="block-title">中午 / 下午 — 圣诞老人村 + 冰上卡丁车</div>
           <ul class="tl">
-            <li><span class="t">19:30</span><div><div class="what">抵达集合点 City Center · Korkalonkatu 23 <span class="b b-confirmed">PICKUP &amp; DROP-OFF CONFIRMED</span></div><div class="note"><p>Apukka 官方回复：接送仅提供 Rovaniemi city center（Korkalonkatu 23）和 Santa Claus Village 两个点，不提供其他地点接送；住处靠近市中心，官方建议选 Korkalonkatu 23</p><p>19:40 发车 · 提前约 10 分钟到达（19:30 前到）· 活动结束送回 Korkalonkatu 23，步行回 Airbnb（Valtakatu 40 距市中心很近）</p></div></div></li>
-            <li><span class="t">19:40</span><div><div class="what">Apukka Shuttle 发车</div></div></li>
-            <li class="core"><span class="t">20:30</span><div><div class="what">Snowtrain to Northern Lights Camp <span class="b b-core">核心</span><span class="b b-booked">BOOKED</span></div><div class="note">Apukka Resort · 约 3 小时 · Snowtrain + Arctic forest + Northern Lights Camp + campfire · 包含篝火、热饮/小食及冬季装备等（以最终 voucher 为准）· 固定极光营地体验（非长距离移动追云团）· 增加一个观测极光的晚上</div></div></li>
+            <li><span class="t">12:05</span><div><div class="what">Santa Claus Village 自由游览（12:05–13:40）<span class="b b-flexible">FLEXIBLE</span></div><div class="note"><p>免费入村，无需预约 · 北极圈标志线打卡 · 圣诞老人邮局 · 圣诞老人合影 · 雪景拍照 · 纪念品店 · 热巧克力 · <a href="https://santaclausvillage.info/">santaclausvillage.info</a></p><p>优先利用 12:00–13:40 的自然光拍照（1月上旬 14:00 前后已接近日落 / 黄昏）· 合影排队太久可放弃，不影响 14:00 卡丁车</p></div></div></li>
+            <li><span class="t">13:40</span><div><div class="what">冰上卡丁车签到 / 装备准备（13:40–14:00）<span class="b b-toconfirm">TO CONFIRM</span></div><div class="note">签到时间以最终订单为准，暂时预留 20 分钟</div></div></li>
+            <li class="core"><span class="t">14:00</span><div><div class="what">Santa’s Ice Karting – Standard Programme（14:00–15:00）<span class="b b-tobook">TO BOOK</span></div><div class="note"><p>Santa’s Motor Park · Pukinpolku 6, Rovaniemi · 2 adults · 总时长 1 小时 · 实际驾驶约 25 分钟（分两轮）· 参考价 €95/人 · 约 €190 / 2人（未订未付，不计入已花费）· 最低身高 140cm · 无需驾照</p><p>预订入口：<a href="https://santasmotorpark.com/">官网</a> · <a href="https://www.getyourguide.com/s/?q=Santa+Claus+Village+Ice+Karting">GetYourGuide</a> · <a href="https://wildnordic.fi/santas-ice-karting/">Wild Nordic</a> · <a href="https://www.sooperfare.com/attractions/santas-ice-karting-1400">Sooperfare</a></p><p>预订策略：优先选支持提前 24 小时免费取消的同款第三方产品，其次 48 / 72 小时；官网取消政策较严，暂不优先 · 第三方是否为同款产品、1/5 14:00 库存、最终价格、取消及天气退款政策、签到时间<strong>均未确认</strong></p><p>选 14:00 而不是 12:00：可以自然醒、慢慢吃早午餐，并先用自然光逛圣诞村</p></div></div></li>
+            <li><span class="t">15:00</span><div><div class="what">驯鹿雪橇 / 热巧克力 / 自由活动（15:00–15:45）<span class="b b-optional">OPTIONAL</span><span class="b b-none">WALK-IN</span></div><div class="note"><p>Santa Claus Reindeer · 不提前预订 · 400m 短程约 6 分钟，€30起/人（€60起 / 2人）· 800m 森林路线约 10–15 分钟，€50起/人（€100起 / 2人）· 两条路线二选一 · <a href="https://www.santaclausreindeer.fi/">santaclausreindeer.fi</a></p><p>卡丁车结束后按气温、体力、营业时间和排队情况决定 · 体力好选 800m，累了直接回 Airbnb</p></div></div></li>
+            <li><span class="t">15:45</span><div><div class="what">打车返回 Airbnb（15:45–16:05）<span class="b b-est">ESTIMATED</span></div></div></li>
+            <li><span class="t">16:05</span><div><div class="what">Airbnb 休息 · 换衣服（16:05–16:45）<span class="b b-recovery">RECOVERY</span></div></div></li>
           </ul></div>
+        <div class="block"><div class="block-title">晚餐 — 两家均已预约，临近再二选一</div>
+          <ul class="tl">
+            <li><span class="t">17:00</span><div><div class="what">晚餐 17:00–18:30 · Arctic Restaurant / Gustav Kitchen &amp; Bar 二选一 <span class="b b-booked">两家均 BOOKED</span></div>
+              <div class="options">
+                <div class="opt oa"><b>Option A · Arctic Restaurant</b>1/5（周二）17:00 · 2人 · Valtakatu 18, 96200 Rovaniemi · DinnerBooking 订位 · 建议 18:30 前结束 · <a href="https://www.google.com/maps/search/?api=1&amp;query=Arctic+Restaurant+Rovaniemi">Google Maps</a> <span class="b b-booked">BOOKED</span> <span class="b b-confirmed">CONFIRMED</span></div>
+                <div class="opt ob"><b>Option B · Gustav Kitchen &amp; Bar</b>1/5（周二）17:00 · 2人 · Restaurant Hall · Koskikatu 12, Rovaniemi · TableOnline 订位 · 桌位保留 17:00–19:00 · 已留言 18:30 前结束 · 无押金 · <a href="https://www.gustavkitchenbar.fi/">gustavkitchenbar.fi</a> <span class="b b-booked">BOOKED</span> <span class="b b-confirmed">CONFIRMED</span></div>
+              </div>
+              <div class="note" style="margin-top:8px">两家都保留，不设默认 · 临近用餐日按菜单、当天口味和体力二选一，在各自取消期限前取消另一家 · 预算只计一顿晚餐 · Taiga（Valtakatu 33）12/1–2/28 只接受 walk-in，保留为 walk-in 备选</div></div></li>
+            <li><span class="t">18:30</span><div><div class="what">休息 · 准备晚间保暖装备（18:30–19:15）<span class="b b-flexible">FLEXIBLE</span></div><div class="note">去 Snowtrain 前先备好次日冰瀑的衣服、鞋子、暖宝宝和早餐（次日 07:45 集合）</div></div></li>
+          </ul></div>
+        <div class="block"><div class="block-title">夜晚 — Apukka Snowtrain（19:30 集合 · 19:40 发车 · 20:30–23:30 活动）</div>
+          <ul class="tl">
+            <li><span class="t">19:15</span><div><div class="what">从 Airbnb 出发 <span class="b b-rec">RECOMMENDED</span></div></div></li>
+            <li><span class="t">19:30</span><div><div class="what">抵达集合点 · Korkalonkatu 23, 96200 Rovaniemi <span class="b b-confirmed">PICKUP &amp; DROP-OFF CONFIRMED</span></div><div class="note"><p>官方要求提前约 10 分钟到达 · Apukka 仅提供 Korkalonkatu 23（市中心）与 Santa Claus Village 两个接送点，不提供 Airbnb 单独接送 · 最终使用市中心接送点</p><p>⚠️ 迟到错过接驳车导致无法参加，不予退款</p></div></div></li>
+            <li><span class="t">19:40</span><div><div class="what">Apukka Shuttle 准时发车 <span class="b b-confirmed">CONFIRMED</span></div></div></li>
+            <li class="core"><span class="t">20:30</span><div><div class="what">Snowtrain to Northern Lights Camp 正式开始 <span class="b b-core">核心</span><span class="b b-paid">BOOKED / PAID</span></div><div class="note">Apukka Resort · Tutkijantie 28, 96900 Rovaniemi · 20:30–23:30 · 2 adults · €224 / 2人 · 已全额付款 · Snowtrain + Arctic forest + Northern Lights Camp + campfire · 包含项目以最终 voucher 为准 · 固定极光营地体验（非长距离移动追云团）</div></div></li>
+            <li><span class="t">23:30</span><div><div class="what">Snowtrain 正式活动结束 <span class="b b-booked">BOOKED</span></div><div class="note">之后接驳巴士送回 Korkalonkatu 23（下车点已确认）· 返程发车时间 / 回到市中心时间 <span class="b b-toconfirm">TO CONFIRM</span></div></div></li>
+            <li><span class="t soft">午夜后</span><div><div class="what">步行回 Airbnb · 尽快休息 <span class="b b-est">ESTIMATED</span></div></div></li>
+          </ul></div>
+        <div class="callout">Apukka 取消政策：提前超过 24 小时取消可全额退款 · 条款同时涉及 experience departure 与 activity start，建议保守地在 2027/1/4 19:40 前办理，不等最后时刻</div>
       </div>
-      <div class="costs"><span>Snowtrain<b>€224 / 2人</b></span></div>
+      <div class="costs"><span>Snowtrain<b>€224 / 2人 · 已付</b></span><span>Ice Karting<b>约 €190 / 2人 · TO BOOK</b></span><span>早午餐<b>约 €30–40 · 暂估</b></span><span>圣诞村往返 Taxi<b>约 €50–70 · 暂估</b></span><span>驯鹿（可选）<b>€60起 或 €100起 · 二选一</b></span><span>晚餐<b>按实际 · 只计一顿</b></span></div>
     </article>
 
     <article class="day" id="d4">
@@ -514,10 +564,13 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
       <div class="day-body">
         <div class="block"><div class="block-title">全天</div>
           <ul class="tl">
+            <li><span class="t">06:45</span><div><div class="what">起床 · 早餐 · 换衣服 <span class="b b-rec">RECOMMENDED</span></div></div></li>
+            <li><span class="t">07:30</span><div><div class="what">从 Airbnb 步行出发 <span class="b b-rec">RECOMMENDED</span></div></div></li>
             <li><span class="t">07:45</span><div><div class="what">抵达 Beyond Arctic Office · Valtakatu 21 <span class="b b-confirmed">MEETING POINT CONFIRMED</span></div><div class="note"><p>集合点已由供应商确认：Beyond Arctic Office, Valtakatu 21, Rovaniemi · 要求 07:45 到达 · 自行前往 office（与 Airbnb Valtakatu 40 同一条街）</p><p>如有需要，运营方可在活动期间提供保暖冬装和合适的靴子</p></div></div></li>
             <li class="core"><span class="t">08:00</span><div><div class="what">Beyond Arctic – Korouoma Frozen Waterfalls Adventure <span class="b b-core">核心</span><span class="b b-booked">BOOKED</span><span class="b b-confirmed">START TIME CONFIRMED</span></div><div class="note"><p>Beyond Arctic · Standard rate · Start 08:00 · 约 6–7 小时 · 2 adults · Small group / minivan · Frozen waterfall hiking（约 3 km 徒步）· Campfire lunch · Photography-oriented guide</p><p>注：供应商邮件未单独确认回程送至 Airbnb 的安排，结束时间与回程以当天实际为准</p></div></div></li>
-            <li><span class="t soft">下午</span><div><div class="what">徒步结束 · 返回罗瓦涅米 · 回住宿休息</div><div class="note">预计下午返回 · 18:30 前抵达餐厅即可</div></div></li>
+            <li><span class="t">14:00</span><div><div class="what">14:00–15:00 左右预计活动结束 <span class="b b-est">ESTIMATED</span></div><div class="note">返回地点与时间以当天实际安排为准 · 回住宿洗澡、休息 · 18:30 前到餐厅即可</div></div></li>
           </ul></div>
+        <div class="callout"><p><strong>取消政策：</strong>超过 7 天（180 天内）扣 10%，两人可退 €261 · 7 天以内、超过 1 天扣 50%，可退 €145 · 1 天以内不退款</p><p>建议 <strong>2026/12/29 前</strong>决定是否改为 Riisitunturi 雪怪森林 · 目前保留冰瀑徒步，不自动更换或取消 · 防滑装备与摄影服务细节以原产品信息为准</p></div>
         <div class="block"><div class="block-title">晚餐 — 已预订</div>
           <ul class="tl">
             <li><span class="t">18:30</span><div><div class="what">晚餐：Ravintola Nili <span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div><div class="note"><p>18:30（芬兰当地时间）· 2人 · À la carte 单点 · Valtakatu 20, 96200 Rovaniemi（与 Airbnb Valtakatu 40 同街，步行即到）</p><p>传统拉普兰料理 · 驯鹿肉 · 北极鱼类 · 当地野生食材 · 预订成功，无需再次预约</p></div></div></li>
@@ -537,7 +590,7 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
       <div class="day-body">
         <div class="block"><div class="block-title">白天 — 转场</div>
           <ul class="tl">
-            <li><span class="t">10:55</span><div><div class="what">Airbnb Valtakatu 40 出发</div><div class="note">Taxi → Rovaniemi Bus Station <span class="b b-toarrange">TO ARRANGE</span></div></div></li>
+            <li><span class="t">10:55</span><div><div class="what">Airbnb Valtakatu 40 出发 <span class="b b-rec">RECOMMENDED</span></div><div class="note">Taxi → Rovaniemi Bus Station <span class="b b-toarrange">TO ARRANGE</span></div></div></li>
             <li><span class="t">11:15</span><div><div class="what">抵达 Rovaniemi Bus Station</div></div></li>
             <li><span class="t">11:45</span><div><div class="what">长途大巴 Rovaniemi → Saariselkä Holiday Club <span class="b b-booked">BOOKED</span></div><div class="note">Eskelisen Lapin Linjat · Matkahuolto 票 · Rovaniemi → Karasjok express · Rovaniemi Bus Station Bay 2 · 11:45 → 15:30（3h45m）· €49.80/人 · €99.60 / 2人 · No seat reservation · 我们的下车点是 Saariselkä Holiday Club</div></div></li>
             <li><span class="t">15:30</span><div><div class="what">抵达 Saariselkä Holiday Club</div><div class="note">Holiday Club → NLV：需询问 NLV 是否提供 pickup；如不提供则短程本地 Taxi <span class="b b-toconfirm">TO CONFIRM</span></div></div></li>
@@ -563,7 +616,7 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
       <div class="day-body">
         <div class="block"><div class="block-title">上午 / 中午</div>
           <ul class="tl">
-            <li><span class="t">09:45</span><div><div class="what">抵达 NLV Safari House 集合</div></div></li>
+            <li><span class="t">09:45</span><div><div class="what">计划抵达 NLV Safari House 集合</div><div class="note">S3 未预订 · 时间与价格均为计划 / 参考，以最终订单为准</div></div></li>
             <li class="core"><span class="t">10:00</span><div><div class="what">[S3] Snowmobile &amp; Ice Fishing <span class="b b-core">核心</span><span class="b b-tobook">TO BOOK</span></div><div class="note"><p>Northern Lights Village Saariselkä · 10:00–14:00（4h）· 集合：NLV Safari House · 2 人共乘一台雪地摩托</p><p>包含：雪地摩托穿越拉普兰荒野 · 冰湖 · 钻冰洞 · 冰钓 · 荒野/湖畔午餐 · 热饮/小食（按运营方 package）· 保暖衣物 · 雪地摩托装备 · 向导带队</p><p>参考价约 €438 / 2人（以实际结账页为准，未订未付，暂不计入已花费）</p></div></div></li>
           </ul></div>
         <div class="block"><div class="block-title">下午</div>
@@ -597,9 +650,9 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
       <div class="day-body">
         <div class="block"><div class="block-title">上午</div>
           <ul class="tl">
-            <li><span class="t">09:15</span><div><div class="what">抵达 NLV Safari House 集合（出发前 15 分钟）</div></div></li>
-            <li class="core"><span class="t">09:30</span><div><div class="what">[H2] Husky Safari（10km）<span class="b b-core">核心</span><span class="b b-paid">BOOKED / PAID</span></div><div class="note"><p>Northern Lights Village Saariselkä · 09:30–11:15（1h45）· 2 adults · 约 10 km · 2 人一雪橇 · self-driving 自驾哈士奇雪橇 · 集合：NLV Safari House</p><p>已付 €355.87 / 2人（Card charge: SGD 536.39 — 同一笔交易，行程记账按 €355.87 计）</p></div></div></li>
-            <li><span class="t">11:15+</span><div><div class="what">返回 NLV · 取行李 / 收拾准备离开</div><div class="note">Check-out：12:00 前 · 时间允许的话 Lunch / 休息</div></div></li>
+            <li><span class="t">09:15</span><div><div class="what">抵达 NLV Safari House 签到（出发前 15 分钟）<span class="b b-confirmed">CONFIRMED</span></div><div class="note">建议活动前就把行李整理好，避免 11:15 结束后离 12:00 退房太紧</div></div></li>
+            <li class="core"><span class="t">09:30</span><div><div class="what">[H2] Husky Safari（10km）<span class="b b-core">核心</span><span class="b b-paid">BOOKED / PAID</span></div><div class="note"><p>Northern Lights Village Saariselkä · 09:30–11:15（1h45）· 2 adults · 约 10 km · 2 人一雪橇 · self-driving 自驾哈士奇雪橇 · 集合：NLV Safari House</p><p>已付 €355.87 / 2人（Card charge: SGD 536.39 — 同一笔交易，行程记账按 €355.87 计）</p><p>⚠️ 两位成人都需签署 Liability Waiver for Husky Safaris <span class="b b-toarrange">TO DO</span> · 酒店可能提前 24 小时通知时间调整，1/8 注意查看邮件 · 确认邮件发出后原则上不可退款</p></div></div></li>
+            <li><span class="t">11:15+</span><div><div class="what">返回 NLV · 取行李 / 收拾准备离开</div><div class="note">Check-out：12:00 前 <span class="b b-confirmed">CONFIRMED</span> · 之后午餐 / 休息 / 寄存行李</div></div></li>
           </ul></div>
         <div class="block"><div class="block-title">转场（航班 18:35，Husky 11:15 结束，时间非常充裕）</div>
           <ul class="tl">
@@ -678,6 +731,11 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
     </ul><div class="sub-total"><span>小计</span><span>CNY 22,332 + €99.60</span></div></div>
 
     <div class="bcard pending-card"><h3>📋 待预订 / 未计入已花费</h3><ul>
+      <li><div class="lab">Jan 5 · Santa’s Ice Karting 14:00（约 €190 / 2人）</div><span class="b b-tobook">TO BOOK</span></li>
+      <li><div class="lab">Jan 5 · Osaka Teppanyaki 早午餐（约 €30–40，暂估）</div><span class="b b-plan">PLANNED</span></li>
+      <li><div class="lab">Jan 5 · 圣诞老人村往返 Taxi（约 €50–70，暂估）</div><span class="b b-toarrange">TO ARRANGE</span></li>
+      <li><div class="lab">Jan 5 · 驯鹿雪橇 400m €60起 / 800m €100起（二选一，不重复计）</div><span class="b b-optional">OPTIONAL</span></li>
+      <li><div class="lab">Jan 5 · 正式晚餐（Arctic / Gustav 两家已订，二选一，只计一顿）</div><span class="b b-none">按实际消费</span></li>
       <li><div class="lab">Jan 8 · S3 Snowmobile &amp; Ice Fishing（约 €438 / 2人）</div><span class="b b-tobook">TO BOOK</span></li>
       <li><div class="lab">Jan 7/8 · Igloo Sauna &amp; Hot Tub（约 €105）</div><span class="b b-optional">OPTIONAL / FLEXIBLE</span></li>
       <li><div class="lab">Jan 7/8 · Mobile Aurora Chase（价格视供应商）</div><span class="b b-weather">WEATHER-DEPENDENT</span></li>
@@ -722,30 +780,39 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
         <li class="done">1/5 Apukka 接送：Korkalonkatu 23 往返（官方确认不提供其他地点）</li>
         <li class="done">1/6 Beyond Arctic 集合点：Office, Valtakatu 21</li>
         <li class="done">1/6 Beyond Arctic 07:45 集合 / 08:00 出发</li>
+        <li class="done"><strong>1/5 Arctic Restaurant 晚餐 17:00 · 2人 · 预订成功</strong></li>
         <li class="done"><strong>1/5 Gustav Kitchen &amp; Bar 晚餐 17:00 · 2人 · 预订成功</strong></li>
         <li class="done"><strong>1/6 Ravintola Nili 晚餐 18:30 · 2人 · 预订成功</strong></li>
+        <li class="done">NLV 住宿全额付清（€1,288）</li>
         <li class="done">1/9 NLV Husky Safari 10km · 09:30–11:15 · 已订已付</li></ul></td></tr>
-      <tr><td><span class="b b-pending">PENDING RESERVATION</span></td><td><ul class="chk">
-        <li>1/5 Taiga：12月1日已发邮件询问能否提前订位，<strong>等待回复</strong>（官网 12/1–2/28 只接受 walk-in；不能订则 1/5 16:00 开门 walk-in，能订再决定是否换回并取消 Gustav）</li>
-        <li>1/3 Arctic Restaurant 17:00 — 核对追光集合时间后决定是否预约</li>
+      <tr><td><span class="b b-pending">DINING · 待决定</span></td><td><ul class="chk">
+        <li>临近 1/5 在 Arctic Restaurant / Gustav 中二选一，并在各自取消期限前取消另一家</li>
+        <li>确认 Osaka Teppanyaki 1/5 营业时间、10:30 是否有自助及价格</li>
         <li>核对各餐厅 2027年1月实际营业时间 / 节假日安排 / 取消政策</li></ul></td></tr>
-      <tr><td><span class="b b-toconfirm">TO CONFIRM</span></td><td><ul class="chk"><li>1/7 Saariselkä Holiday Club → NLV 交通</li></ul></td></tr>
-      <tr><td><span class="b b-tobook">TO BOOK</span></td><td><ul class="chk"><li>1/8 NLV S3 Snowmobile &amp; Ice Fishing · 10:00–14:00</li></ul></td></tr>
+      <tr><td><span class="b b-tobook">TO BOOK</span></td><td><ul class="chk">
+        <li>1/5 Santa’s Ice Karting 14:00（核对取消政策及签到时间）</li>
+        <li>1/8 NLV S3 Snowmobile &amp; Ice Fishing · 10:00–14:00</li></ul></td></tr>
+      <tr><td><span class="b b-toconfirm">TO CONFIRM / TO DO</span></td><td><ul class="chk">
+        <li>两人签署 Husky Liability Waiver</li>
+        <li>1/5 Snowtrain 返程巴士具体时间（如供应商能提供）</li>
+        <li>1/7 Saariselkä Holiday Club → NLV 交通</li>
+        <li>12/29 前决定 1/6 是否改 Riisitunturi（目前保留冰瀑）</li></ul></td></tr>
       <tr><td><span class="b b-toarrange">TO ARRANGE</span></td><td><ul class="chk"><li>1/9 NLV → Ivalo Airport 接送（入住期间向 NLV 安排）</li></ul></td></tr>
       <tr><td><span class="b b-weather">FLEXIBLE / WEATHER-DEPENDENT</span></td><td><ul class="chk">
         <li>1/7 或 1/8 Igloo Sauna &amp; Hot Tub（按极光天气和剩余时段选日期）</li>
-        <li>1/7 或 1/8 外部小团 Mobile Aurora Chase（按实际天气与云量决定）</li></ul></td></tr>
+        <li>1/7 或 1/8 外部小团 Mobile Aurora Chase（按实际天气与云量决定）</li>
+        <li>1/5 驯鹿雪橇（现场按体力与排队决定）</li></ul></td></tr>
     </tbody></table></div>
 
   <h3 class="tbl-title">🎄 已预订活动</h3>
   <div class="tbl-wrap"><table>
     <thead><tr><th>日期 / 活动</th><th>服务商</th><th>价格（2人）</th><th>状态 / 备注</th></tr></thead>
     <tbody>
-      <tr><td>Jan 3 · Guaranteed Northern Lights Hunting Adventure<span class="sub">19:00–02:00, ~7h</span></td><td>Wild About Lapland</td><td><span class="price">€340</span></td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">交通 CONFIRMED</span></div>自行前往 Wild About Lapland Office 集合 · 返程可送回住宿（活动当天告诉导游/司机送回 Airbnb Valtakatu 40）· 含专业导游摄影</td></tr>
+      <tr><td>Jan 3 · Guaranteed Northern Lights Hunting Adventure<span class="sub">19:00–02:00, ~7h</span></td><td>Wild About Lapland</td><td><span class="price">€340</span></td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">交通 CONFIRMED</span></div>18:40 从 Airbnb 出发（建议）· 19:00 前自行抵达 Wild About Lapland Office · 返程可送回住宿（活动当天告诉导游/司机送回 Airbnb Valtakatu 40）· 含专业导游摄影 · 已全额付款<br>可能因天气提前到 18:00（当天通知）· 当天 15:00 前可申请免费改期 · 天气取消 / 未拍到极光按保证政策全额退款 · 主动取消：&gt;7 天扣 10%，7 天内扣 50%，1 天内扣 100%</td></tr>
       <tr><td>Jan 4 · Icebreaker Sampo Afternoon Cruise with transfer from Rovaniemi<span class="sub">13:30–17:30</span></td><td>The Icebreaking Company（官网直订）</td><td><span class="price">€1,112</span><span class="sub">Cruise €1,052 + 摄影 €60</span></td><td><div class="badges"><span class="b b-paid">BOOKED / PAID</span><span class="b b-confirmed">PICKUP &amp; DROP-OFF CONFIRMED</span></div>已付清 · Balance €0 · 含 Rovaniemi 往返 shuttle · 供应商已确认：Scandic Pohjanhovi Hotel（Pohjanpuistikko 2）10:00 上车 · 09:45–09:50 在正门外等候 · 大型黑色巴士 / Icebreaker 标识 · 回程约 19:40 送回 Scandic Pohjanhovi<br>取消政策：开始前 14 天（GMT+2）之前免费取消，全额退款 · 建议最晚 2026/12/20 前处理</td></tr>
-      <tr><td>Jan 5 · Snowtrain to Northern Lights Camp<span class="sub">~3h</span></td><td>Apukka Resort</td><td><span class="price">€224</span></td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">PICKUP &amp; DROP-OFF CONFIRMED</span></div>官方确认：接送仅限 Korkalonkatu 23（city center）或 Santa Claus Village，不提供其他地点 · 选 Korkalonkatu 23 · 19:40 发车，19:30 前到 · 回程送回同一点，步行回 Airbnb · 包含项目以最终 voucher 为准</td></tr>
-      <tr><td>Jan 6 · Korouoma Frozen Waterfalls Adventure<span class="sub">Start 08:00, ~6–7h</span></td><td>Beyond Arctic</td><td><span class="price">€290</span><span class="sub">€145/人</span></td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">MEETING LOCATION &amp; TIME CONFIRMED</span></div>供应商已确认：自行前往 Beyond Arctic Office, Valtakatu 21 · 07:45 到达 · 08:00 出发 · 如需可借保暖冬装和靴子 · 约 3km 徒步<br>注：回程送至 Airbnb 未在邮件中单独确认，不视为已确认安排</td></tr>
-      <tr><td>Jan 9 · [H2] Husky Safari 10km<span class="sub">09:30–11:15, 1h45</span></td><td>Northern Lights Village Saariselkä</td><td><span class="price">€355.87</span><span class="sub">Card charge: SGD 536.39（同一笔交易，不重复计）</span></td><td><div class="badges"><span class="b b-paid">BOOKED / PAID</span></div>2 adults · 约 10 km · 2 人一雪橇 · self-driving · 集合：NLV Safari House · 09:15 到（出发前 15 分钟）</td></tr>
+      <tr><td>Jan 5 · Snowtrain to Northern Lights Camp<span class="sub">~3h</span></td><td>Apukka Resort</td><td><span class="price">€224</span></td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">PICKUP &amp; DROP-OFF CONFIRMED</span></div>官方确认：接送仅限 Korkalonkatu 23（city center）或 Santa Claus Village，不提供 Airbnb 接送 · 选 Korkalonkatu 23 · 19:15 出发（建议）· 19:30 到达 · 19:40 发车 · 20:30–23:30 活动 · 回程送回同一点（返程发车时间待确认），步行回 Airbnb · 包含项目以最终 voucher 为准<br>提前 24 小时以上取消全额退款，建议 1/4 19:40 前办理 · 迟到错过接驳车不退款</td></tr>
+      <tr><td>Jan 6 · Korouoma Frozen Waterfalls Adventure<span class="sub">Start 08:00, ~6–7h</span></td><td>Beyond Arctic</td><td><span class="price">€290</span><span class="sub">€145/人</span></td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">MEETING LOCATION &amp; TIME CONFIRMED</span></div>供应商已确认：自行前往 Beyond Arctic Office, Valtakatu 21 · 07:45 到达 · 08:00 出发 · 如需可借保暖冬装和靴子 · 约 3km 徒步<br>注：回程送至 Airbnb 未在邮件中单独确认，不视为已确认安排<br>取消：&gt;7 天扣 10%（退 €261）· 7 天内扣 50%（退 €145）· 1 天内不退 · 12/29 前决定是否改 Riisitunturi</td></tr>
+      <tr><td>Jan 9 · [H2] Husky Safari 10km<span class="sub">09:30–11:15, 1h45</span></td><td>Northern Lights Village Saariselkä</td><td><span class="price">€355.87</span><span class="sub">Card charge: SGD 536.39（同一笔交易，不重复计）</span></td><td><div class="badges"><span class="b b-paid">BOOKED / PAID</span></div>2 adults · 约 10 km · 2 人一雪橇 · self-driving · 集合：NLV Safari House（Rovaniementie 3222E, 99830 Saariselkä）· 09:15 签到 · 09:30 开始 · 11:15 结束<br>两人需签署 Liability Waiver · 可能提前 24 小时通知调整 · 确认后原则上不可退款</td></tr>
     </tbody></table></div>
 
   <h3 class="tbl-title">✈ 交通</h3>
@@ -774,6 +841,7 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
       <tr><td>Jan 3</td><td>Wild About Lapland 集合与返程</td><td><span class="b b-confirmed">CONFIRMED</span></td><td>自行前往 Wild About Lapland Office 集合 · 返程可送回 Airbnb —— 活动当天告诉导游/司机</td></tr>
       <tr><td>Jan 4</td><td>Sampo Icebreaker 官方 shuttle</td><td><span class="b b-confirmed">CONFIRMED</span></td><td>Pickup &amp; drop-off 均已确认：Scandic Pohjanhovi Hotel（Pohjanpuistikko 2）· 10:00 上车，09:45–09:50 在正门外等候 · 大型黑色巴士 / Icebreaker 标识 · 回程约 19:40 送回 Scandic Pohjanhovi（视路况）</td></tr>
       <tr><td>Jan 5</td><td>Apukka Snowtrain 接送</td><td><span class="b b-confirmed">CONFIRMED</span></td><td>官方确认仅提供 Korkalonkatu 23（city center）/ Santa Claus Village 两点接送 · 选 Korkalonkatu 23 · 19:40 发车，19:30 前到 · 回程送回同一点，步行回 Airbnb</td></tr>
+      <tr><td>Jan 5</td><td>Airbnb / Osaka → Santa Claus Village → Airbnb</td><td><span class="b b-toarrange">TO ARRANGE</span></td><td>Taxi · 11:45 去 / 15:45 回 · 单程约 10–15 分钟，约 €25–35 / 辆（暂估）· 公交备选约 25–35 分钟</td></tr>
       <tr><td>Jan 6</td><td>Beyond Arctic Korouoma 集合</td><td><span class="b b-confirmed">CONFIRMED</span></td><td>集合点与时间已确认：自行前往 Beyond Arctic Office, Valtakatu 21 · 07:45 到达 · 08:00 出发 · 如需可借冬装和靴子 · 回程送至 Airbnb 未单独确认</td></tr>
       <tr><td>Jan 7</td><td>Airbnb → Rovaniemi Bus Station</td><td><span class="b b-toarrange">TO ARRANGE</span></td><td>Taxi · 建议约 10:55 出发 · 约 11:15 到车站 · 大巴 11:45 发车</td></tr>
       <tr><td>Jan 7</td><td>Saariselkä Holiday Club → NLV</td><td><span class="b b-toconfirm">TO CONFIRM</span></td><td>需询问 NLV 是否提供 pickup · 否则本地短程 Taxi</td></tr>
@@ -784,13 +852,15 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
   <div class="tbl-wrap"><table>
     <thead><tr><th style="width:40px">#</th><th>项目</th><th>状态</th><th>备注</th></tr></thead>
     <tbody>
+      <tr><td>0</td><td>Jan 5 · Santa’s Ice Karting · 14:00–15:00</td><td><span class="b b-tobook">TO BOOK</span></td><td>Santa’s Motor Park · 参考 €95/人，约 €190 / 2人 · 优先选可提前 24h 免费取消的同款第三方产品 · 库存 / 价格 / 取消政策 / 签到时间均待最终订单确认</td></tr>
       <tr><td>1</td><td>Jan 8 · [S3] Snowmobile &amp; Ice Fishing · 10:00–14:00</td><td><span class="b b-tobook">TO BOOK</span></td><td>NLV · 约 €438 / 2人（以实际结账页为准）· 未订未付，不计入已花费</td></tr>
       <tr><td>2</td><td>Jan 7 或 Jan 8 · Igloo Sauna &amp; Hot Tub（NLV 自营 · 私享 1h）</td><td><div class="badges"><span class="b b-optional">OPTIONAL</span><span class="b b-flexible">FLEXIBLE</span></div></td><td>约 €105 / 1–4 人（以实际预订页为准）· 按极光天气和剩余时段选日期 · 极光窗口优先</td></tr>
       <tr><td>3</td><td>Jan 7 / Jan 8 · Mobile Aurora Chase</td><td><div class="badges"><span class="b b-flexible">FLEXIBLE</span><span class="b b-weather">WEATHER-DEPENDENT</span></div></td><td>价格视所选供应商而定（见下方备选清单）· 按实际云况和可订情况决定</td></tr>
       <tr><td>4</td><td>Jan 9 · NLV → Ivalo Airport</td><td><span class="b b-toarrange">TO ARRANGE</span></td><td>入住期间向 NLV 安排</td></tr>
       <tr><td>5</td><td>各段本地 Taxi</td><td><span class="b b-toarrange">TO ARRANGE</span></td><td>Airbnb → 车站 / Holiday Club → NLV（如无 pickup）等</td></tr>
       <tr><td>6</td><td>Helsinki local transport / airport transport</td><td><span class="b b-toarrange">TO ARRANGE</span></td><td>机场快线 / 电车等</td></tr>
-      <tr><td>7</td><td>未含在住宿 / 活动 package 里的餐食</td><td><span class="b b-none">现场支付</span></td><td>不计入已花费</td></tr>
+      <tr><td>7</td><td>未含在住宿 / 活动 package 里的餐食</td><td><span class="b b-none">现场支付</span></td><td>不计入已花费 · 含 1/5 Osaka 早午餐（约 €30–40）与 1/5 晚餐（二选一，只计一顿）</td></tr>
+      <tr><td>8</td><td>Jan 5 · 驯鹿雪橇（Santa Claus Reindeer）</td><td><div class="badges"><span class="b b-optional">OPTIONAL</span><span class="b b-none">WALK-IN</span></div></td><td>400m €60起 / 800m €100起（两人，二选一不重复计）· 现场决定</td></tr>
     </tbody></table></div>
 
   <h3 class="tbl-title">🍴 罗瓦涅米餐厅安排 · Dining</h3>
@@ -798,9 +868,10 @@ footer .en{font-family:Fraunces,serif;font-style:italic}
     <thead><tr><th>日期 / 餐厅</th><th>类型 / 特色</th><th>状态</th><th>备注</th></tr></thead>
     <tbody>
       <tr><td>Jan 6 · Ravintola Nili · 18:30<span class="sub"><a href="https://nili.fi/en/contact/">nili.fi</a> · <a href="https://book.dinnerbooking.com/">dinnerbooking.com</a></span></td><td>传统拉普兰料理 · 驯鹿肉 · 北极鱼类 · 当地野生食材</td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div></td><td>2人 · À la carte · Valtakatu 20, 96200 Rovaniemi（Airbnb 同街步行即到）· 预订成功，无需再约 · 优先级 1</td></tr>
-      <tr><td>Jan 5 · Gustav Kitchen &amp; Bar · 17:00<span class="sub"><a href="https://www.gustavkitchenbar.fi/en/home/">gustavkitchenbar.fi</a></span></td><td>现代欧洲及北欧料理 · 休闲氛围</td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div></td><td>2027年1月5日（周二）17:00 · 2人 · Restaurant Hall · Koskikatu 12, Rovaniemi · TableOnline 订位<br>桌子保留 2 小时（17:00–19:00），18:30 前结束用餐没问题（19:30 需到 Korkalonkatu 23 集合 Apukka）· 已向餐厅留言 18:30 前结束 · 无押金 · 取消条款确认页未列明，以确认信为准</td></tr>
-      <tr><td>Jan 3 · Arctic Restaurant · 17:00 可选<span class="sub"><a href="https://www.arcticrestaurant.fi/">arcticrestaurant.fi</a></span></td><td>现代北欧料理 · 北极鱼类 · 驯鹿</td><td><span class="b b-none">未预约</span></td><td>第三家值得考虑的正式餐厅 · 需核对追光接送时间（18:40 出发去 WAL office）后再决定 · 优先级 3</td></tr>
-      <tr><td>Lappish Restaurant Taiga · 1/5 备选<span class="sub"><a href="https://www.restauranttaiga.fi/">restauranttaiga.fi</a></span></td><td>现代拉普兰料理 · 驯鹿 · 北极鱼类 · 森林浆果 · Valtakatu 33</td><td><span class="b b-waiting">WAITING FOR REPLY</span></td><td>官网公告：2026年12月1日—2027年2月28日不接受订位，只接受 walk-in（1/5 在此窗口内）· 12月1日已发邮件询问 1/5 17:00 两人能否提前订位，等待回复<br>若不能订：1/5 当天 16:00 开门就去 walk-in；若能订：再决定是否换回 Taiga 并取消 Gustav</td></tr>
+      <tr><td>Jan 5 · Option A · Arctic Restaurant · 17:00<span class="sub"><a href="https://www.arcticrestaurant.fi/">arcticrestaurant.fi</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Arctic+Restaurant+Rovaniemi">Google Maps</a></span></td><td>现代北欧料理 · 北极鱼类 · 驯鹿</td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div></td><td>2027年1月5日（周二）17:00 · 2人 · Valtakatu 18, 96200 Rovaniemi · DinnerBooking 订位 · 建议 18:30 前结束（19:30 需到 Korkalonkatu 23 集合 Apukka）<br>与 Option B 二选一，临近决定，期限前取消另一家</td></tr>
+      <tr><td>Jan 5 · Option B · Gustav Kitchen &amp; Bar · 17:00<span class="sub"><a href="https://www.gustavkitchenbar.fi/">gustavkitchenbar.fi</a></span></td><td>现代欧洲及北欧料理 · 休闲氛围</td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div></td><td>2027年1月5日（周二）17:00 · 2人 · Restaurant Hall · Koskikatu 12, Rovaniemi · TableOnline 订位<br>桌位保留 17:00–19:00 · 已向餐厅留言 18:30 前结束 · 无押金 · 取消条款以确认信为准<br>与 Option A 二选一，临近决定，期限前取消另一家</td></tr>
+      <tr><td>Jan 5 · Osaka Teppanyaki Rovaniemi · 10:30 早午餐<span class="sub"><a href="https://www.google.com/maps/search/?api=1&amp;query=Osaka+Teppanyaki+Rovaniemi">Google Maps</a></span></td><td>日式及亚洲自助 · 海鲜 · 铁板烧</td><td><div class="badges"><span class="b b-plan">PLANNED</span><span class="b b-none">WALK-IN</span></div></td><td>Koskikatu 25（Rinteenkulma 购物中心一楼）· Airbnb 步行 5–10 分钟 · 两人约 €30–40（暂估）· 1/5 营业时间 / 10:30 是否有自助 / 价格待确认</td></tr>
+      <tr><td>Lappish Restaurant Taiga · Walk-in 备选<span class="sub"><a href="https://www.restauranttaiga.fi/">restauranttaiga.fi</a></span></td><td>现代拉普兰料理 · 驯鹿 · 北极鱼类 · 森林浆果 · Valtakatu 33</td><td><span class="b b-none">WALK-IN</span></td><td>官网：2026年12月1日—2027年2月28日不接受常规预约，只接受 walk-in · 无需再提前订位</td></tr>
       <tr><td>Restaurant Gaissa</td><td>传统芬兰及拉普兰料理</td><td><span class="b b-none">未预约</span></td><td>市中心临时用餐备选 · 优先级 5</td></tr>
       <tr><td>Pure Burger Rovaniemi</td><td>汉堡 · 休闲快餐</td><td><span class="b b-none">未预约</span></td><td>普通简餐备选 · 优先级最低，无需特别安排</td></tr>
     </tbody></table></div>
@@ -973,7 +1044,7 @@ var ITEMS=[
  {i:"d8",c:"dc",n:"旅游保险保单（电子版）",q:"",o:"s",p:"must",t:"检查冬季活动保障"},
  {i:"d9",c:"dc",n:"各项活动预订凭证（电子版）",q:"",o:"s",p:"must",t:"保存集合地点"},
  {i:"d10",c:"dc",n:"巴士车票（电子版）",q:"",o:"s",p:"must",t:"Rovaniemi → Saariselkä"},
- {i:"d11",c:"dc",n:"餐厅预订确认（电子版）",q:"",o:"s",p:"rec",t:"Nili（1/6）、Gustav（1/5）已确认；Taiga 等回复"},
+ {i:"d11",c:"dc",n:"餐厅预订确认（电子版）",q:"",o:"s",p:"rec",t:"Nili（1/6）、Arctic + Gustav（1/5，二选一）已确认"},
  {i:"d12",c:"dc",n:"护照及签证电子备份",q:"每人1份",o:"e",p:"must",t:"安全保存"},
  {i:"d13",c:"dc",n:"信用卡／银行卡",q:"每人至少1张",o:"e",p:"must",t:"确认境外支付"},
  {i:"d14",c:"dc",n:"少量欧元现金",q:"共用",o:"s",p:"rec",t:"备用"},
@@ -1030,7 +1101,7 @@ var ITEMS=[
  {i:"g8",c:"ms",n:"太阳镜",q:"每人1副",o:"e",p:"opt",t:"雪地反光"}
 ];
 var TODOS=[
- ["t1","行程确认",["确认两人护照及申根签证","确认新加坡 PR 卡及返新加坡文件","核对国际航班和芬兰境内航班","确认 Airbnb 入住说明","确认 NLV 玻璃屋预订","确认 Sampo 破冰船接送地点","确认 Korouoma 冰瀑活动及防滑装备","确认 Snowtrain 集合地点","确认 Saariselkä 巴士车票","确认雪地摩托活动安排","确认 Husky 自驾活动是否预订","确认 Nili 餐厅：1月6日 18:30","等 Taiga 邮件回复（1/5 已订 Gustav 17:00 兜底）","检查旅游保险及冬季活动保障"]],
+ ["t1","行程确认",["确认两人护照及申根签证","确认新加坡 PR 卡及返新加坡文件","核对国际航班和芬兰境内航班","确认 Airbnb 入住说明","确认 NLV 玻璃屋预订","确认 Sampo 破冰船接送地点","确认 Korouoma 冰瀑活动及防滑装备","确认 Snowtrain 集合地点","确认 Saariselkä 巴士车票","确认雪地摩托活动安排","确认 Husky 自驾活动是否预订","确认 Nili 餐厅：1月6日 18:30","1/5 晚餐 Arctic / Gustav 二选一，期限前取消另一家","检查旅游保险及冬季活动保障","预订 1/5 14:00 Ice Karting（核对取消政策与签到时间）","两人签署 Husky 免责协议"]],
  ["t2","住宿与食品",["确认 Airbnb 厨房及锅具情况","确认 NLV 玻璃屋是否允许泡面","确认便携烧水壶支持 230V","测试折叠泡面碗是否耐高温","查看 1月3日 超市营业时间","安排抵达后采购食物","检查携带食品的芬兰入境规定"]],
  ["t3","出发前一周",["查看芬兰天气预报","两人试穿完整保暖装备","试穿雪地靴","检查袜子、帽子、手套、面罩","测试烧水壶","测试充电宝和充电线","下载离线地图","保存全部预订凭证","检查行李额","确认平板是否携带","检查充气枕、充气坐垫","检查一次性毛巾是否准备","检查姜茶蜂蜜是否装箱"]],
  ["t4","出发当天重点检查",["护照","申根签证","PR 卡","手机","钱包及银行卡","耳机","充电宝","充电线","姜茶蜂蜜","便携烧水壶","折叠泡面碗","保温杯","欧标转换插头","泡面及食品","充气枕","充气坐垫","一次性毛巾","两人的雪地靴","两人的保暖衣裤","帽子、手套、面罩","必要药品"]]
@@ -1217,9 +1288,10 @@ render();
     </ul></div>
     <div class="bcard todo"><h3>💡 待办 / 提醒</h3><ul>
       <li><strong>接送全部确认</strong> — WAL：自行到 office，返程可送回 Airbnb · Sampo：Scandic Pohjanhovi 10:00 上车 / 约 19:40 送回 · Apukka：Korkalonkatu 23 往返（官方不提供其他地点接送）· Beyond Arctic：自行前往 Office Valtakatu 21，07:45 集合</li>
-      <li><strong>需要预订 / 安排</strong> — 1/8 NLV S3 Snowmobile &amp; Ice Fishing（10:00–14:00）· 确认 1/7 Holiday Club→NLV 交通 · 1/9 NLV→Ivalo 机场交通入住期间向 NLV 安排</li>
+      <li><strong>需要预订 / 安排</strong> — 1/5 14:00 Santa’s Ice Karting · 1/8 NLV S3 Snowmobile &amp; Ice Fishing（10:00–14:00）· 两人签署 Husky 免责协议 · 确认 1/7 Holiday Club→NLV 交通 · 1/9 NLV→Ivalo 机场交通入住期间向 NLV 安排</li>
+      <li><strong>1/5 晚餐</strong> — Arctic Restaurant 与 Gustav 均已订 17:00，临近二选一并在期限前取消另一家</li>
       <li><strong>保持机动</strong> — 1/7 与 1/8 晚均 FLEXIBLE / WEATHER-DEPENDENT（Glass Cabin / Mobile Chase / Igloo Sauna 按云量定）· 极光天气窗口优先于 Sauna</li>
-      <li><strong>关键取消节点</strong> — Airbnb：12月20日前全额退款 · Sampo：开始前 14 天（GMT+2）免费取消，建议最晚 2026/12/20 前处理 · NLV 已全额付清（不可退）</li>
+      <li><strong>关键取消节点</strong> — Airbnb：12月20日前全额退款 · Sampo：开始前 14 天（GMT+2）免费取消，建议最晚 2026/12/20 前处理 · Korouoma：12/29 前决定是否改 Riisitunturi · Apukka：建议 1/4 19:40 前 · NLV 已全额付清（不可退）</li>
     </ul></div>
   </div>
 
@@ -1233,6 +1305,8 @@ render();
       <tr><td>Jan 3 · Guaranteed Northern Lights Hunting Adventure<span class="sub">Wild About Lapland</span></td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div></td><td><span class="price">€340</span></td><td><a href="https://wildaboutlapland.com">wildaboutlapland.com</a> · 夜间小团追极光（19:00–02:00）· 含导游摄影 · Original booking link to be added</td></tr>
       <tr><td>Jan 4 · Icebreaker Sampo Afternoon Cruise<span class="sub">The Icebreaking Company / Experience365</span></td><td><div class="badges"><span class="b b-paid">BOOKED / PAID</span><span class="b b-confirmed">CONFIRMED</span></div></td><td><span class="price">€1,112</span><span class="sub">含 €60 摄影</span></td><td><a href="https://experience365.fi/icebreaker-sampo-cruise/">experience365.fi/icebreaker-sampo-cruise</a> · 官方直订（此前 Klook 订单已取消）· 含往返接驳 / 船上午餐 / 迎宾饮品 / 导览 / 冰上行走与漂浮 / SnowCastle 门票 / 摄影 · 集合安排以官方确认邮件为准</td></tr>
       <tr><td>Jan 5 · Snowtrain to Northern Lights Camp<span class="sub">Apukka Resort</span></td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div></td><td><span class="price">€224</span><span class="sub">€112/人</span></td><td><a href="https://apukkaresort.fi/activities/winter-activities/northern-lights-tours-in-winter/snowtrain-to-northern-lights-camp/">apukkaresort.fi · Snowtrain 项目页</a> · 雪地列车 / 极光营地 / 篝火 / 热饮 / 冬装 · 集合点 Korkalonkatu 23 · 19:40（已获官方确认）</td></tr>
+      <tr><td>Jan 5 · Santa’s Ice Karting 14:00<span class="sub">Santa’s Motor Park</span></td><td><span class="b b-tobook">TO BOOK</span></td><td><span class="price">约 €190</span><span class="sub">€95/人</span></td><td><a href="https://santasmotorpark.com/">santasmotorpark.com</a> · <a href="https://www.getyourguide.com/s/?q=Santa+Claus+Village+Ice+Karting">GetYourGuide</a> · <a href="https://wildnordic.fi/santas-ice-karting/">Wild Nordic</a> · <a href="https://www.sooperfare.com/attractions/santas-ice-karting-1400">Sooperfare</a> · Pukinpolku 6 · 第三方取消政策未确认</td></tr>
+      <tr><td>Jan 5 · Santa Claus Village / 驯鹿雪橇<span class="sub">Santa Claus Reindeer</span></td><td><div class="badges"><span class="b b-flexible">FLEXIBLE</span><span class="b b-optional">OPTIONAL</span></div></td><td>入村免费<span class="sub">驯鹿 €60起 / €100起</span></td><td><a href="https://santaclausvillage.info/">santaclausvillage.info</a> · <a href="https://www.santaclausreindeer.fi/">santaclausreindeer.fi</a> · 驯鹿不提前订，现场决定</td></tr>
       <tr><td>Jan 6 · Korouoma Frozen Waterfalls Adventure<span class="sub">Beyond Arctic</span></td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div></td><td><span class="price">€290</span></td><td><a href="https://beyondarctic.com">beyondarctic.com</a> · 冬季峡谷徒步 / 冰瀑景观 · 集合：Beyond Arctic Office, Valtakatu 21 · 07:45（已获官方确认）· Original booking link to be added</td></tr>
       <tr><td>Jan 8 · [S3] Snowmobile &amp; Ice Fishing<span class="sub">Northern Lights Village</span></td><td><span class="b b-tobook">TO BOOK</span></td><td><span class="price">约 €438</span></td><td><a href="https://saariselka.northernlightsvillage.com/experiences">NLV 体验活动总目录</a> · 10:00–14:00 · 优先酒店自营；满额再比较第三方 · 预订时确认驾驶条件 / 保险自付额 / 防寒服是否包含</td></tr>
       <tr><td>Jan 8 晚 · Aurora Evening<span class="sub">参考：A3 Aurora Hunting by Snowmobile 或外部小巴追猎</span></td><td><div class="badges"><span class="b b-flexible">FLEXIBLE</span><span class="b b-weather">WEATHER-DEPENDENT</span></div></td><td>视选择</td><td><a href="https://saariselka.northernlightsvillage.com/experiences">NLV 体验目录</a> · 外部供应商见上方「Mobile Aurora Chase 备选清单」· 按当晚云量现场决定，不提前锁定</td></tr>
@@ -1261,9 +1335,10 @@ render();
     <thead><tr><th>餐厅</th><th>状态</th><th>链接 / 备注</th></tr></thead>
     <tbody>
       <tr><td>Ravintola Nili · Jan 6 · 18:30 · 2人</td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div></td><td><a href="https://nili.fi/en/contact/">nili.fi</a> · 订位平台 <a href="https://book.dinnerbooking.com/">dinnerbooking.com</a> · Valtakatu 20, Rovaniemi</td></tr>
-      <tr><td>Gustav Kitchen &amp; Bar · Jan 5 · 17:00 · 2人</td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div></td><td><a href="https://www.gustavkitchenbar.fi/en/home/">gustavkitchenbar.fi</a> · Koskikatu 12, Rovaniemi · TableOnline 订位</td></tr>
-      <tr><td>Arctic Restaurant · Jan 3 · 17:00 可选</td><td><span class="b b-none">未预约</span></td><td><a href="https://www.arcticrestaurant.fi/">arcticrestaurant.fi</a></td></tr>
-      <tr><td>Lappish Restaurant Taiga · Jan 5 备选</td><td><span class="b b-waiting">WAITING FOR REPLY</span></td><td><a href="https://www.restauranttaiga.fi/">restauranttaiga.fi</a> · Valtakatu 33 · 12/1–2/28 只接受 walk-in，已发邮件询问能否提前订位</td></tr>
+      <tr><td>Arctic Restaurant · Jan 5 · 17:00 · 2人（Option A）</td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div></td><td><a href="https://www.arcticrestaurant.fi/">arcticrestaurant.fi</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Arctic+Restaurant+Rovaniemi">Google Maps</a> · Valtakatu 18, Rovaniemi · DinnerBooking 订位 · 与 Gustav 二选一</td></tr>
+      <tr><td>Gustav Kitchen &amp; Bar · Jan 5 · 17:00 · 2人（Option B）</td><td><div class="badges"><span class="b b-booked">BOOKED</span><span class="b b-confirmed">CONFIRMED</span></div></td><td><a href="https://www.gustavkitchenbar.fi/">gustavkitchenbar.fi</a> · Koskikatu 12, Rovaniemi · TableOnline 订位 · 与 Arctic 二选一</td></tr>
+      <tr><td>Osaka Teppanyaki Rovaniemi · Jan 5 · 10:30 早午餐</td><td><span class="b b-plan">PLANNED</span></td><td><a href="https://www.google.com/maps/search/?api=1&amp;query=Osaka+Teppanyaki+Rovaniemi">Google Maps</a> · Koskikatu 25 · Walk-in · 营业时间待确认</td></tr>
+      <tr><td>Lappish Restaurant Taiga · Walk-in 备选</td><td><span class="b b-none">WALK-IN</span></td><td><a href="https://www.restauranttaiga.fi/">restauranttaiga.fi</a> · Valtakatu 33 · 12/1–2/28 只接受 walk-in</td></tr>
       <tr><td>Restaurant Gaissa · 市中心临时备选</td><td><span class="b b-none">未预约</span></td><td>Google Maps 搜索餐厅名称</td></tr>
       <tr><td>Pure Burger Rovaniemi · 简餐备选</td><td><span class="b b-none">未预约</span></td><td>Google Maps 搜索餐厅名称 · 无需预约</td></tr>
     </tbody></table></div>
